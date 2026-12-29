@@ -44,6 +44,9 @@ enableRobotsTXT = true
 [[params.tagGroups]]
   name = "Business & Entrepreneurship"
   tags = ["entrepreneurship"]
+[[params.tagGroups]]
+  name = "Games & Play"
+  tags = ["chess"]
 
 [taxonomies]
   tag = "tags"
